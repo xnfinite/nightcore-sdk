@@ -1,0 +1,14 @@
+{
+  "boot-source": {
+    "kernel_image_path": "firecracker_assets/vmlinux",
+    "boot_args": "console=ttyS0 reboot=k panic=1 pci=off root=/dev/vda rw init=/opt/start_nightcore.sh"
+  },
+  "drives": [{
+    "drive_id": "rootfs",
+    "path_on_host": "firecracker_assets/rootfs.ext4",
+    "is_root_device": true,
+    "is_read_only": false
+  }],
+  "machine-config": { "vcpu_count": 1, "mem_size_mib": 128, "smt": false },
+  "logger": { "log_path": "logs/firecracker_boot.log", "level": "Info" }
+}

@@ -1,0 +1,1 @@
+{"rustc":4826714390000139368,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[7594865283157881361,"build_script_build",false,8126694816638614227]],"local":[{"RerunIfChanged":{"output":"release/build/cap-primitives-427d804166dbb45f/output","paths":["build.rs"]}}],"rustflags":["-C","link-arg=-fuse-ld=mold"],"config":0,"compile_kind":0}

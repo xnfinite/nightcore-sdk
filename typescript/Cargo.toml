@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/nightcore-sdk-ts"]
+resolver = "3"

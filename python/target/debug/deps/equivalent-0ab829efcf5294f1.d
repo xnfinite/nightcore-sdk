@@ -1,0 +1,7 @@
+/home/gabeg/dev/nightcore-sdk-py/target/debug/deps/equivalent-0ab829efcf5294f1.d: /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/equivalent-1.0.2/src/lib.rs
+
+/home/gabeg/dev/nightcore-sdk-py/target/debug/deps/libequivalent-0ab829efcf5294f1.rlib: /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/equivalent-1.0.2/src/lib.rs
+
+/home/gabeg/dev/nightcore-sdk-py/target/debug/deps/libequivalent-0ab829efcf5294f1.rmeta: /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/equivalent-1.0.2/src/lib.rs
+
+/home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/equivalent-1.0.2/src/lib.rs:

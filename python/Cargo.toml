@@ -1,0 +1,14 @@
+[package]
+name = "nightcore-sdk-py"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "nightcore_sdk_py"      # must match #[pymodule]
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["extension-module"] }
+anyhow = "1"
+
+nightcore-sdk = { path = "../nightcore-sdk-rs" }

@@ -1,0 +1,43 @@
+{
+  "name": "@nightcore/nightcore-sdk-win32-x64-msvc",
+  "description": "Prebuilt binary package for `nightcore-sdk-ts` on `win32-x64-msvc`.",
+  "version": "0.1.0",
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "main": "index.node",
+  "files": [
+    "index.node"
+  ],
+  "neon": {
+    "type": "binary",
+    "rust": "x86_64-pc-windows-msvc",
+    "node": "win32-x64-msvc",
+    "os": "win32",
+    "arch": "x64",
+    "abi": "msvc"
+  },
+  "author": "gabriel ginn",
+  "keywords": [
+    "nightcore",
+    "nightcore-sdk",
+    "nightcore-worker",
+    "wasm",
+    "webassembly",
+    "rust",
+    "neon",
+    "sdk",
+    "security",
+    "verification",
+    "ed25519",
+    "sha256",
+    "trusted-compute",
+    "verified-execution",
+    "sandboxing",
+    "wasmtime"
+  ],
+  "license": "MIT"
+}

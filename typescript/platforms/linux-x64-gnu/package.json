@@ -1,0 +1,43 @@
+{
+  "name": "@nightcore/nightcore-sdk-linux-x64-gnu",
+  "description": "Prebuilt binary package for `nightcore-sdk-ts` on `linux-x64-gnu`.",
+  "version": "0.1.0",
+  "os": [
+    "linux"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "main": "index.node",
+  "files": [
+    "index.node"
+  ],
+  "neon": {
+    "type": "binary",
+    "rust": "x86_64-unknown-linux-gnu",
+    "node": "linux-x64-gnu",
+    "os": "linux",
+    "arch": "x64",
+    "abi": "gnu"
+  },
+  "author": "gabriel ginn",
+  "keywords": [
+    "nightcore",
+    "nightcore-sdk",
+    "nightcore-worker",
+    "wasm",
+    "webassembly",
+    "rust",
+    "neon",
+    "sdk",
+    "security",
+    "verification",
+    "ed25519",
+    "sha256",
+    "trusted-compute",
+    "verified-execution",
+    "sandboxing",
+    "wasmtime"
+  ],
+  "license": "MIT"
+}

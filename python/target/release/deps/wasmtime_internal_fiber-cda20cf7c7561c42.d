@@ -1,0 +1,10 @@
+/home/gabeg/dev/nightcore-sdk-py/target/release/deps/wasmtime_internal_fiber-cda20cf7c7561c42.d: /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/lib.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/stackswitch.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/unix.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/stackswitch/x86_64.rs
+
+/home/gabeg/dev/nightcore-sdk-py/target/release/deps/libwasmtime_internal_fiber-cda20cf7c7561c42.rlib: /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/lib.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/stackswitch.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/unix.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/stackswitch/x86_64.rs
+
+/home/gabeg/dev/nightcore-sdk-py/target/release/deps/libwasmtime_internal_fiber-cda20cf7c7561c42.rmeta: /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/lib.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/stackswitch.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/unix.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/stackswitch/x86_64.rs
+
+/home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/lib.rs:
+/home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/stackswitch.rs:
+/home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/unix.rs:
+/home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmtime-internal-fiber-37.0.3/src/stackswitch/x86_64.rs:

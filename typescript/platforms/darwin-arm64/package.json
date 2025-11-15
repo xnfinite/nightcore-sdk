@@ -1,0 +1,43 @@
+{
+  "name": "@nightcore/nightcore-sdk-darwin-arm64",
+  "description": "Prebuilt binary package for `nightcore-sdk-ts` on `darwin-arm64`.",
+  "version": "0.1.0",
+  "os": [
+    "darwin"
+  ],
+  "cpu": [
+    "arm64"
+  ],
+  "main": "index.node",
+  "files": [
+    "index.node"
+  ],
+  "neon": {
+    "type": "binary",
+    "rust": "aarch64-apple-darwin",
+    "node": "darwin-arm64",
+    "os": "darwin",
+    "arch": "arm64",
+    "abi": null
+  },
+  "author": "gabriel ginn",
+  "keywords": [
+    "nightcore",
+    "nightcore-sdk",
+    "nightcore-worker",
+    "wasm",
+    "webassembly",
+    "rust",
+    "neon",
+    "sdk",
+    "security",
+    "verification",
+    "ed25519",
+    "sha256",
+    "trusted-compute",
+    "verified-execution",
+    "sandboxing",
+    "wasmtime"
+  ],
+  "license": "MIT"
+}

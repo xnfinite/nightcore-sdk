@@ -1,0 +1,11 @@
+/home/gabeg/dev/nightcore-sdk-py/target/debug/deps/wasmprinter-f32e42d1dab9184b.d: /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/lib.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/component.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/operand_stack.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/operator.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/print.rs
+
+/home/gabeg/dev/nightcore-sdk-py/target/debug/deps/libwasmprinter-f32e42d1dab9184b.rlib: /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/lib.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/component.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/operand_stack.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/operator.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/print.rs
+
+/home/gabeg/dev/nightcore-sdk-py/target/debug/deps/libwasmprinter-f32e42d1dab9184b.rmeta: /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/lib.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/component.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/operand_stack.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/operator.rs /home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/print.rs
+
+/home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/lib.rs:
+/home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/component.rs:
+/home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/operand_stack.rs:
+/home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/operator.rs:
+/home/gabeg/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasmprinter-0.239.0/src/print.rs:
