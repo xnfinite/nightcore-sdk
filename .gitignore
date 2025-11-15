@@ -1,0 +1,23 @@
+# Rust
+target/
+**/*.rs.bk
+
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.so
+venv/
+.maturin/
+build/
+dist/
+
+# Node/TypeScript
+node_modules/
+target/
+dist/
+build/
+
+# OS junk
+.DS_Store
+Thumbs.db
