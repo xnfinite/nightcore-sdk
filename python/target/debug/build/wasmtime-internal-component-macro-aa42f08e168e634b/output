@@ -1,2 +1,0 @@
-cargo:rerun-if-changed=build.rs
-cargo:rustc-env=DEBUG_OUTPUT_DIR=/home/gabeg/dev/nightcore-sdk-py/target/debug/build/wasmtime-internal-component-macro-aa42f08e168e634b/out

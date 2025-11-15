@@ -1,1 +1,0 @@
-{"rustc":4826714390000139368,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[4193315367590695172,"build_script_build",false,7013687242531470897]],"local":[{"RerunIfChanged":{"output":"debug/build/wasmtime-internal-fiber-64387cf87534466d/output","paths":["build.rs"]}}],"rustflags":["-C","link-arg=-fuse-ld=mold"],"config":0,"compile_kind":0}

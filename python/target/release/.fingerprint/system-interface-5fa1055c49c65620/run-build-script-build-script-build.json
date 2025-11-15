@@ -1,1 +1,0 @@
-{"rustc":4826714390000139368,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[6479575702606277341,"build_script_build",false,16540612661229585089]],"local":[{"RerunIfChanged":{"output":"release/build/system-interface-5fa1055c49c65620/output","paths":["build.rs"]}}],"rustflags":["-C","link-arg=-fuse-ld=mold"],"config":0,"compile_kind":0}

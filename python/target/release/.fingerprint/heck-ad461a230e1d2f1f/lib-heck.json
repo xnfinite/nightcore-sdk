@@ -1,1 +1,0 @@
-{"rustc":4826714390000139368,"features":"[]","declared_features":"[]","target":17886154901722686619,"profile":1369601567987815722,"path":2767667752290816369,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/heck-ad461a230e1d2f1f/dep-lib-heck","checksum":false}}],"rustflags":["-C","link-arg=-fuse-ld=mold"],"config":2069994364910194474,"compile_kind":0}

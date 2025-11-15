@@ -1,1 +1,0 @@
-{"rustc":4826714390000139368,"features":"[]","declared_features":"[]","target":8726396592336845528,"profile":2225463790103693989,"path":9331795029944387716,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"debug/.fingerprint/indoc-7ec556758cafa0c3/dep-lib-indoc","checksum":false}}],"rustflags":["-C","link-arg=-fuse-ld=mold"],"config":2069994364910194474,"compile_kind":0}

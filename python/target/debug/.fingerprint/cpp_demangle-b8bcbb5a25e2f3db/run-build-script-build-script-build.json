@@ -1,1 +1,0 @@
-{"rustc":4826714390000139368,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[287823073923905436,"build_script_build",false,9234704249525902367]],"local":[{"RerunIfChanged":{"output":"debug/build/cpp_demangle-b8bcbb5a25e2f3db/output","paths":["build.rs"]}}],"rustflags":["-C","link-arg=-fuse-ld=mold"],"config":0,"compile_kind":0}
